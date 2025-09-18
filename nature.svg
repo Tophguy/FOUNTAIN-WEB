@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <!-- Sky -->
+  <rect width="800" height="300" fill="#AFCBFF"/>
+  
+  <!-- Sun -->
+  <circle cx="600" cy="100" r="60" fill="#FFEB99"/>
+  
+  <!-- Light Rays -->
+  <polygon points="600,160 650,250 550,250" fill="#FFEB99" opacity="0.3"/>
+  <polygon points="660,100 750,120 730,80" fill="#FFEB99" opacity="0.3"/>
+  <polygon points="600,40 650,0 550,0" fill="#FFEB99" opacity="0.3"/>
+  <polygon points="540,100 450,120 470,80" fill="#FFEB99" opacity="0.3"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="300" width="800" height="200" fill="#E0E0E0"/>
+  
+  <!-- Mountains -->
+  <polygon points="0,300 200,150 400,300" fill="#C9A94F" opacity="0.7"/>
+  <polygon points="350,300 550,100 750,300" fill="#C9A94F" opacity="0.6"/>
+  <polygon points="150,300 350,200 550,300" fill="#C9A94F" opacity="0.8"/>
+  
+  <!-- Trees -->
+  <rect x="100" y="250" width="20" height="50" fill="#2E2E2E"/>
+  <polygon points="110,150 60,250 160,250" fill="#6E8B8B"/>
+  <polygon points="110,180 70,260 150,260" fill="#6E8B8B"/>
+  
+  <rect x="700" y="250" width="20" height="50" fill="#2E2E2E"/>
+  <polygon points="710,150 660,250 760,250" fill="#6E8B8B"/>
+  <polygon points="710,180 670,260 750,260" fill="#6E8B8B"/>
+  
+  <!-- Path -->
+  <path d="M300,500 Q400,450 500,500" fill="#FAFAFA"/>
+</svg>

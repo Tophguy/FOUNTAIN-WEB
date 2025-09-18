@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" height="auto">
+  <!-- Background -->
+  <rect width="900" height="400" fill="#f5f5f5" />
+  
+  <!-- Leadership Team - 3 figures side by side -->
+  <!-- Pastor 1 (Apostle Victor) -->
+  <g transform="translate(150, 50)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="50" fill="#8d5524" />
+    <!-- Suit -->
+    <rect x="-40" y="50" width="80" height="150" fill="#1a1a1a" />
+    <rect x="-40" y="50" width="80" height="30" fill="#ffffff" /> <!-- Shirt collar -->
+    <rect x="-10" y="50" width="20" height="60" fill="#800020" /> <!-- Tie -->
+    <!-- Face features -->
+    <circle cx="-15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="-15" cy="-10" r="4" fill="#000000" />
+    <circle cx="15" cy="-10" r="4" fill="#000000" />
+    <!-- Smile -->
+    <path d="M-20,20 Q0,35 20,20" fill="none" stroke="#000000" stroke-width="2" />
+    <!-- Name -->
+    <text x="0" y="230" text-anchor="middle" font-family="Arial" font-size="16" fill="#333">Apostle Victor</text>
+    <text x="0" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">Senior Pastor</text>
+  </g>
+  
+  <!-- Pastor 2 (Sarah Victor) -->
+  <g transform="translate(450, 50)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="50" fill="#c68642" />
+    <!-- Dress -->
+    <rect x="-45" y="50" width="90" height="150" fill="#4169e1" />
+    <!-- Face features -->
+    <circle cx="-15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="-15" cy="-10" r="4" fill="#000000" />
+    <circle cx="15" cy="-10" r="4" fill="#000000" />
+    <!-- Smile -->
+    <path d="M-20,20 Q0,35 20,20" fill="none" stroke="#000000" stroke-width="2" />
+    <!-- Hair -->
+    <path d="M-50,-10 Q-50,-50 0,-60 Q50,-50 50,-10 Q50,0 40,0 L-40,0 Q-50,0 -50,-10 Z" fill="#000000" />
+    <!-- Name -->
+    <text x="0" y="230" text-anchor="middle" font-family="Arial" font-size="16" fill="#333">Sarah Victor</text>
+    <text x="0" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">Women's Ministry</text>
+  </g>
+  
+  <!-- Pastor 3 (Pastor Joseph) -->
+  <g transform="translate(750, 50)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="50" fill="#a0522d" />
+    <!-- Suit -->
+    <rect x="-40" y="50" width="80" height="150" fill="#2f4f4f" />
+    <rect x="-40" y="50" width="80" height="30" fill="#ffffff" /> <!-- Shirt collar -->
+    <rect x="-10" y="50" width="20" height="60" fill="#000080" /> <!-- Tie -->
+    <!-- Face features -->
+    <circle cx="-15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="15" cy="-10" r="8" fill="#ffffff" />
+    <circle cx="-15" cy="-10" r="4" fill="#000000" />
+    <circle cx="15" cy="-10" r="4" fill="#000000" />
+    <!-- Smile -->
+    <path d="M-20,20 Q0,35 20,20" fill="none" stroke="#000000" stroke-width="2" />
+    <!-- Name -->
+    <text x="0" y="230" text-anchor="middle" font-family="Arial" font-size="16" fill="#333">Pastor Joseph</text>
+    <text x="0" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="#666">Youth Pastor</text>
+  </g>
+  
+  <!-- Subtle background elements -->
+  <circle cx="150" cy="50" r="100" fill="url(#leaderGlow1)" />
+  <circle cx="450" cy="50" r="100" fill="url(#leaderGlow2)" />
+  <circle cx="750" cy="50" r="100" fill="url(#leaderGlow3)" />
+  
+  <!-- Definitions for gradients -->
+  <defs>
+    <radialGradient id="leaderGlow1" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffdb58" stop-opacity="0.2" />
+    </radialGradient>
+    <radialGradient id="leaderGlow2" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#4169e1" stop-opacity="0.1" />
+    </radialGradient>
+    <radialGradient id="leaderGlow3" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#2f4f4f" stop-opacity="0.1" />
+    </radialGradient>
+  </defs>
+</svg>
